@@ -365,7 +365,7 @@ public class PluggableCrawlManager extends BaseLockssDaemonManager implements Co
     String jobId = crawlJob.getJobId();
     Cursor<CrawlJob> cursor = pluggableCrawls.find(eq("jobId", jobId));
     if (cursor.size() > 0) {
-      throw new IllegalStateException("Attempt to add jobId " + jobId + "failed. It already exists in queue.");
+      throw new IllegalStateException("Attempt to add jobId " + jobId + " failed. It already exists in queue.");
     }
     pluggableCrawls.insert(crawlJob);
     crawlServiceDb.commit();

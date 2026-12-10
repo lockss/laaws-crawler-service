@@ -63,6 +63,8 @@ POSSIBILITY OF SUCH DAMAGE.
 
     <!-- Needs lockss-legacy repository for lockss-plugins -->
     <!--repository.enabled.lockss-legacy>true</repository.enabled.lockss-legacy -->
+    <!-- Needs lockss-legacy repository for lockss-plugins -->
+    <repository.enabled.lockss-legacy>true</repository.enabled.lockss-legacy>
   </properties>
 
   <dependencies>
